@@ -1,0 +1,69 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "mental": "Undergoes a ground-breaking realization that all other figures in paintings have names, shattering his assumption that only artists were named. Experiences an 'overload' of this new information.",
+            "self_perception": "His namelessness is now understood as a unique exception, not the norm."
+          }
+        }
+      },
+      {
+        "id": "other_paintings",
+        "update": {
+          "attributes": {
+            "figures": "The figures depicted within the paintings are named individuals."
+          }
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "annabelle",
+        "name": "Annabelle",
+        "role": "Named Figure in a Painting"
+      },
+      {
+        "id": "fitzpatrick",
+        "name": "Fitzpatrick",
+        "role": "Named Figure in a Painting"
+      },
+      {
+        "id": "lisa",
+        "name": "Lisa",
+        "role": "Named Figure in a Painting"
+      },
+      {
+        "id": "benedict",
+        "name": "Benedict",
+        "role": "Named Figure in a Painting"
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man realizes his namelessness is unique",
+        "actors": [
+          "the_nameless_man",
+          "gilda_mason",
+          "annabelle",
+          "fitzpatrick",
+          "lisa",
+          "benedict"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "trigger": "Discovering Gilda Mason's name",
+        "details": "The man systematically checks other paintings and discovers that all the figures are named, leading to the overwhelming realization that he is the only one without a name."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Why is the protagonist the only figure in the entire gallery without a name?",
+    "Was this a deliberate choice by Asher Vanderbilt, and if so, what was the reason?",
+    "Will this discovery propel the man on a quest to find or create a name for himself?",
+    "How does this newfound knowledge of his own exceptionalism (being nameless) alter his previous conclusion about being 'unique'?",
+    "Are the other named figures also creations of Asher Vanderbilt?"
+  ]
+}

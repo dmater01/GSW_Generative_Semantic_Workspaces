@@ -1,0 +1,53 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "emotional": "Excited, then intrigued",
+            "action": "Skimming and flipping through the brochure",
+            "perception": "Recognizes the woman visitor in a photo but notes her expression is 'harsher, almost menacing' and unflattering, which contrasts with his direct observations."
+          }
+        }
+      },
+      {
+        "id": "the_woman_visitor",
+        "update": {
+          "role": "Dedicated Observer / Figure of Importance",
+          "state": {
+            "significance": "Is featured in the official gallery brochure",
+            "photographed_appearance": "Expression appears 'harsher, almost menacing'"
+          }
+        }
+      },
+      {
+        "id": "the_leaflet",
+        "update": {
+          "name": "The Brochure/Leaflet",
+          "contents": "Showcases various paintings, sculptures, and includes a photograph of the woman visitor."
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man discovers the woman visitor's photo",
+        "actors": [
+          "the_nameless_man",
+          "the_woman_visitor",
+          "the_leaflet"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "details": "While excitedly skimming the gallery brochure, the man finds an intriguing but unflattering photo of the woman who visits him daily, noting her harsh and menacing expression in the picture."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Why is this woman featured in the gallery's official brochure?",
+    "What is her name and her official role or connection to the gallery (e.g., curator, historian, artist)?",
+    "What is the context behind the photograph that makes her look 'menacing'?",
+    "Will the brochure provide text that explains who she is and why her photo is included?",
+    "How does this discovery change the man's perception of her and her daily visits?"
+  ]
+}

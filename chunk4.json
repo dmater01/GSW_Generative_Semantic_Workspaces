@@ -1,0 +1,63 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "mental": "Becomes contemplative and introspective at midnight, wondering about his creator and the consciousness of other paintings",
+            "emotional": "Feels admiration and gratitude towards his creator for the detail of his existence",
+            "existential": "Experiences a recurring transition from feeling 'cold and empty' to 'human and present'"
+          },
+          "attributes": {
+            "attire": "comfortable dark green"
+          }
+        }
+      },
+      {
+        "id": "asher_vanderbilt",
+        "update": {
+          "role": "Creator and object of the man's admiration and contemplation"
+        }
+      },
+      {
+        "id": "the_painting",
+        "update": {
+          "attributes": {
+            "backdrop": "scenic"
+          }
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "other_paintings",
+        "name": "Other Paintings in the Gallery",
+        "role": "Hypothetical Conscious Entities",
+        "state": {
+          "consciousness": "Questioned by the nameless man; it is unknown if they also think about their creators or long to meet them"
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man's midnight contemplation",
+        "actors": [
+          "the_nameless_man",
+          "asher_vanderbilt",
+          "other_paintings"
+        ],
+        "time": "As the clock struck midnight",
+        "trigger": "His nightly animation",
+        "details": "The man reflects on the care taken in his creation and speculates about the inner lives of the other artworks in the gallery."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "What is the nature of the other paintings' existence? Are they also sentient?",
+    "Will the man ever learn more about Asher Vanderbilt?",
+    "Is there a possibility for the man to meet his creator?",
+    "What is the specific 'scenic backdrop' in the painting?",
+    "Does the man's growing consciousness and questioning have a purpose or an end goal?"
+  ]
+}

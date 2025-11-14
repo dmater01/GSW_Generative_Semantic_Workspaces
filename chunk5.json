@@ -1,0 +1,51 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "mental": "Remains ignorant of the concept of death",
+            "physical": "Reinforces his state of being perpetually trapped since existence"
+          }
+        }
+      },
+      {
+        "id": "asher_vanderbilt",
+        "update": {
+          "role": "Creator and Owner",
+          "state": {
+            "existence": "Deceased (succumbed to death)"
+          }
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "concept_of_death",
+        "name": "The Concept of Death",
+        "role": "Abstract Concept",
+        "state": {
+          "relation_to_protagonist": "Unknown to the man"
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Revelation of Creator's Death",
+        "actors": [
+          "asher_vanderbilt"
+        ],
+        "time": "Past (unspecified)",
+        "details": "The man's owner, implied to be Asher Vanderbilt, has died, a fact the man is unaware of."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "How will the man learn about death, and what will his reaction be?",
+    "Who is the current owner of the painting now that Asher Vanderbilt is dead?",
+    "Does the woman who visits daily know the artist is deceased?",
+    "How did Asher Vanderbilt die?",
+    "Will the man's immortality and ignorance of death become a central theme of his existence?"
+  ]
+}

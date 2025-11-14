@@ -1,0 +1,52 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "action": "Returning to his painting's location",
+            "physical": "Walking quickly while managing dizziness",
+            "perception": "Observes his own painting from an external viewpoint for the first time, finding it looks 'strange' without him"
+          }
+        }
+      },
+      {
+        "id": "the_painting",
+        "update": {
+          "state": {
+            "occupancy": "Temporarily empty",
+            "appearance": "Looks 'strange' without its subject; there is a visible empty space on the red carpet"
+          }
+        }
+      },
+      {
+        "id": "the_gallery",
+        "update": {
+          "attributes": {
+            "layout": "Comprised of multiple rooms or sections, as the man had to round a corner to return to his 'familiar room gallery'"
+          }
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man returns to his empty painting",
+        "actors": [
+          "the_nameless_man",
+          "the_painting"
+        ],
+        "time": "That night",
+        "location": "The familiar room gallery",
+        "details": "After deciding to search for his name, the man hurries back and confronts the strange sight of his own painting, now empty where he should be."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Now that he is looking at the painting from the outside, will he be able to spot his name or any other details he couldn't see from within?",
+    "How does seeing his own empty space affect his sense of identity and existence?",
+    "Is there a risk associated with being outside of his painting for too long?",
+    "Will he be able to get back into the painting easily?",
+    "Could someone else (another animated figure or a human) see the empty painting and realize something is amiss?"
+  ]
+}

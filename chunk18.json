@@ -1,0 +1,57 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "mental": "Lost in thought, seeking answers",
+            "emotional": "Hopeful",
+            "action": "Recalls seeing security guards with leaflets, acquires one",
+            "motivation": "To find useful information about himself and his circumstances"
+          },
+          "abilities": "Can interact with and take physical objects from the gallery (a leaflet)"
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "security_guards",
+        "name": "Security Guards",
+        "role": "Gallery Staff",
+        "state": {
+          "observed_action": "Handing out leaflets near the entrance"
+        }
+      },
+      {
+        "id": "the_leaflet",
+        "name": "The Leaflet",
+        "role": "Potential Information Source",
+        "state": {
+          "possession": "Now held by the man",
+          "origin": "Near the entrance of the gallery"
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man seeks information from a leaflet",
+        "actors": [
+          "the_nameless_man",
+          "the_leaflet"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "trigger": "His confusion and desire for answers",
+        "details": "Lost in thought, the man remembers seeing security guards with leaflets, finds one, and takes it in the hope that it will contain clarifying information about his identity and situation."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "What information does the leaflet contain?",
+    "Will the leaflet provide context about the gallery's collection, the historical period of his painting, or Asher Vanderbilt?",
+    "Can the man read and understand the leaflet's content?",
+    "How will the information in the leaflet, if any, affect his understanding of the words 'slave' and 'playing dress up'?",
+    "Where did he find the leaflet at night? Was it left behind from the day?"
+  ]
+}

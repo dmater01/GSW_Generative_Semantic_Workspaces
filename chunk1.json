@@ -1,0 +1,86 @@
+{
+  "semantic_map": {
+    "actors": [
+      {
+        "id": "the_nameless_man",
+        "name": "The Nameless Man",
+        "role": "Protagonist",
+        "state": {
+          "physical": "Depicted in a painting, kneeling",
+          "emotional": "Stern expression, contemplative",
+          "existence": "Comes alive at night"
+        },
+        "attributes": {
+          "skin_color": "dark"
+        }
+      },
+      {
+        "id": "asher_vanderbilt",
+        "name": "Asher Vanderbilt",
+        "role": "Creator",
+        "state": {
+          "existence": "Mentioned by signature"
+        }
+      },
+      {
+        "id": "the_painting",
+        "name": "The Painting",
+        "role": "Environment",
+        "state": {
+          "location": "In a gallery"
+        },
+        "contains": [
+          "the_nameless_man",
+          "plush_red_carpet",
+          "grand_fireplace"
+        ]
+      },
+      {
+        "id": "the_gallery",
+        "name": "The Gallery",
+        "role": "Location",
+        "state": {
+          "contents": "Many vibrant and colourful paintings"
+        }
+      },
+      {
+        "id": "night",
+        "name": "Night",
+        "role": "Temporal Context",
+        "state": {
+          "event": "Triggers the man's animation"
+        }
+      }
+    ],
+    "spatiotemporal_context": {
+      "time": "Night",
+      "location": "A grand fireplace within a painting, which is inside a gallery"
+    },
+    "events": [
+      {
+        "event": "The man comes alive",
+        "actors": [
+          "the_nameless_man"
+        ],
+        "time": "night",
+        "location": "the_painting"
+      },
+      {
+        "event": "The man observes other paintings",
+        "actors": [
+          "the_nameless_man"
+        ],
+        "time": "night",
+        "location": "the_gallery"
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "What is the significance of the man's stern expression?",
+    "Why does the man come alive at night?",
+    "Are the other figures in the other paintings also alive?",
+    "What is the name of the gallery?",
+    "Will the man ever leave the painting?",
+    "Does the fact that he is the only figure with dark skin have a deeper meaning in this world?"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "action": "Discovered the name of the woman in 'The Golden Girl' painting just as he was about to move on"
+          }
+        }
+      },
+      {
+        "id": "the_golden_girl_figure",
+        "update": {
+          "id": "gilda_mason",
+          "name": "Gilda Mason",
+          "identity": "The named woman in the painting 'The Golden Girl'"
+        }
+      },
+      {
+        "id": "the_golden_girl_painting",
+        "update": {
+          "state": {
+            "description": "Features a blonde woman named Gilda Mason in a cosy home with tea and biscuits"
+          }
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man discovers a name",
+        "actors": [
+          "the_nameless_man",
+          "gilda_mason"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "details": "While observing the painting 'The Golden Girl', the man discovered the name of the subject: Gilda Mason."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Who was Gilda Mason to Asher Vanderbilt? (e.g., a model, muse, family member)",
+    "Why was Gilda Mason's name included on the painting, while the man's was not?",
+    "Does knowing her name change the man's perception of her or his own namelessness?",
+    "Is Gilda Mason a real person, and is she still alive?",
+    "Will the man now search for his own name or identity?"
+  ]
+}

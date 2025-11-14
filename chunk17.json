@@ -1,0 +1,49 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "mental": "Becomes confused and questions the ownership of his own clothes, triggered by the phrase 'playing dress up'. He speculates about borrowing them and the need to return them.",
+            "action": "Glances down at his clothes"
+          },
+          "attributes": {
+            "attire": "comfortable dark green attire made of satin material"
+          }
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "the_mans_attire",
+        "name": "The Man's Attire",
+        "role": "Symbol of Identity / Object of Confusion",
+        "state": {
+          "ownership": "Questioned by the man; he wonders if they are borrowed"
+        },
+        "attributes": {
+          "material": "satin"
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man questions the nature of his attire",
+        "actors": [
+          "the_nameless_man",
+          "the_mans_attire"
+        ],
+        "trigger": "Reading the phrase 'playing dress up'",
+        "details": "The man looks at his satin clothes and begins to question if they truly belong to him, introducing a new layer of uncertainty about his identity and presentation."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Who do the clothes belong to, if not him?",
+    "What is the full context behind him 'playing dress up' in 1748?",
+    "Will this uncertainty about his clothes change how he presents himself or how he feels in his own skin?",
+    "Does the fact that the clothes might not be his diminish the pride he felt in his creator's 'care and detail'?",
+    "Is there anyone or anything in the gallery that can provide answers to these new questions?"
+  ]
+}

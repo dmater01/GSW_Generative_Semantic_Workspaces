@@ -1,0 +1,60 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "observation": "Focuses on a specific, recurring visitor",
+            "mental": "Wonders about her fascination with him; hypothesizes she is a fan of the artist's work"
+          }
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "the_woman_visitor",
+        "name": "A woman with curly black hair and red lipstick",
+        "role": "Dedicated Observer",
+        "state": {
+          "visitation_frequency": "Daily",
+          "behavior": "Stands with arms crossed, lips pursed, studies the painting, sometimes jots in a notebook",
+          "interest": "Specifically focused on the nameless man's painting, ignoring others"
+        },
+        "attributes": {
+          "hair": "curly black",
+          "makeup": "bright red lipstick"
+        },
+        "possessions": [
+          "notebook"
+        ]
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Woman's daily visit",
+        "actors": [
+          "the_woman_visitor",
+          "the_nameless_man"
+        ],
+        "time": "Daily",
+        "location": "the_gallery",
+        "details": "She bypasses other paintings to study the man's painting, sometimes taking notes."
+      },
+      {
+        "event": "Man's speculation",
+        "actors": [
+          "the_nameless_man"
+        ],
+        "details": "He speculates that the woman's interest might be due to her being a fan of Asher Vanderbilt's work."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Who is this woman and what is her profession?",
+    "What specific details is she noting down about the painting?",
+    "Is her interest purely academic/artistic, or is there a personal connection?",
+    "Does she suspect that the man in the painting is alive?",
+    "Will her daily observations lead to a change in the man's condition or understanding?"
+  ]
+}

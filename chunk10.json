@@ -1,0 +1,76 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "emotional": "Smiling in admiration",
+            "mental": "Contemplating the contrast between his own painted frown and the smile of the figure in another painting; questions the reason for his expression",
+            "physical": "Acknowledges the discomfort of his permanent frown but finds solace in his current ability to smile"
+          }
+        }
+      },
+      {
+        "id": "asher_vanderbilt",
+        "update": {
+          "works": "Has multiple pieces in the gallery, including 'The Golden Girl'",
+          "perceived_attributes": "Acknowledged by the man as 'very talented'"
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "the_golden_girl_painting",
+        "name": "The Golden Girl",
+        "role": "Artwork by Asher Vanderbilt",
+        "state": {
+          "description": "Features a blonde woman in a cosy home with tea and biscuits"
+        },
+        "contains": [
+          "the_golden_girl_figure",
+          "cosy_home_setting"
+        ]
+      },
+      {
+        "id": "the_golden_girl_figure",
+        "name": "The Golden Girl (figure)",
+        "role": "Subject of a Painting",
+        "state": {
+          "implied_emotion": "Content, smiling"
+        },
+        "attributes": {
+          "hair": "blonde"
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man observes another of his creator's paintings",
+        "actors": [
+          "the_nameless_man",
+          "the_golden_girl_painting"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "details": "The man finds and admires a painting by Asher Vanderbilt titled 'The Golden Girl'."
+      },
+      {
+        "event": "Man questions his own depiction",
+        "actors": [
+          "the_nameless_man",
+          "the_golden_girl_figure"
+        ],
+        "trigger": "Observing 'The Golden Girl'",
+        "details": "He wonders why he was painted with a frown, unlike the smiling woman, but is glad he can smile in his animated state."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "What is the story or reason behind the man being painted with a frown?",
+    "Is the figure of 'The Golden Girl' also sentient?",
+    "What is the significance of the contrast between the man's stern depiction and the 'Golden Girl's' cosy one?",
+    "Can the man alter his permanent expression within the painting?",
+    "What other works by Asher Vanderbilt are in the gallery, and what do they reveal about him?"
+  ]
+}

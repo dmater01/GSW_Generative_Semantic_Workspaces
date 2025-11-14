@@ -1,0 +1,66 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "emotional": "Adventurous, excited",
+            "physical": "Has left his painting, walking on the wooden floor of the gallery",
+            "location": "The gallery floor",
+            "sensory": "Experiencing dizziness, feeling the difference between the wooden floor and his carpet"
+          },
+          "abilities": "Can exit his painting frame"
+        }
+      },
+      {
+        "id": "other_paintings",
+        "update": {
+          "name": "Fellow Paintings",
+          "state": {
+            "consciousness": "Confirmed; they are aware and capable of emotion and observation ('looked over in curiosity')",
+            "emotional": "Not feeling daring today",
+            "physical": "Remain within their frames"
+          },
+          "abilities": "Implied ability to also leave their frames"
+        }
+      },
+      {
+        "id": "the_gallery",
+        "update": {
+          "attributes": {
+            "floor": "wooden"
+          }
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man exits his painting",
+        "actors": [
+          "the_nameless_man"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "details": "Driven by an adventurous streak, the man successfully climbed out of his frame to test the limits of his 'life' and explore the gallery."
+      },
+      {
+        "event": "Other paintings react",
+        "actors": [
+          "other_paintings",
+          "the_nameless_man"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "details": "The other paintings observed the man's departure from his frame with curiosity but chose not to follow."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "What are the rules and limitations of being outside the frame? Is there a time limit?",
+    "What will happen if a human, like the woman visitor, sees him outside the painting?",
+    "Will the other paintings ever leave their frames?",
+    "What will the man discover now that he can physically explore the gallery?",
+    "Can he interact with the physical world outside of the paintings in a meaningful way?"
+  ]
+}

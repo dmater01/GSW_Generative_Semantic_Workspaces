@@ -1,0 +1,51 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "mental": "Confused and repeatedly analyzing the description, trying to find a hidden meaning or name. He hypothesizes that either his creator forgot his name or considered the label 'slave' to be sufficient.",
+            "emotional": "Disappointed, frowning",
+            "knowledge": "Does not know the meaning of the word 'slave'",
+            "desire": "Strongly wanted a name"
+          }
+        }
+      },
+      {
+        "id": "asher_vanderbilt",
+        "update": {
+          "perceived_intent": "The man now questions if Vanderbilt either forgot his name or intentionally chose not to give him one, deeming 'slave' an adequate identifier."
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "concept_of_slave",
+        "name": "The concept of 'slave'",
+        "role": "Abstract Concept / Identity Label",
+        "state": {
+          "relation_to_protagonist": "The meaning of this word is unknown to the man."
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man processes his given identity",
+        "actors": [
+          "the_nameless_man",
+          "asher_vanderbilt"
+        ],
+        "trigger": "Reading the painting's description",
+        "details": "He repeatedly reads the label, feels disappointment over not having a name, questions his creator's reasoning, and realizes his own ignorance about the central term used to define him."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "How will the man learn the definition of 'slave'?",
+    "What will be the psychological impact on him when he understands what 'slave' means?",
+    "Will this new, misunderstood identity change his interactions with the other (named) figures in the gallery?",
+    "Was the omission of a name an act of cruelty, a reflection of the historical period (1748), or simple forgetfulness by the artist?",
+    "Will he now try to find a name for himself to counteract the label he's been given?"
+  ]
+}

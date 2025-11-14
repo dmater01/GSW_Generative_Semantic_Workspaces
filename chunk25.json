@@ -1,0 +1,45 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "emotional": "Less proud, more muddled",
+            "mental": "Still nameless, but now burdened with more questions",
+            "physical": "Has returned to his kneeling position in the painting",
+            "sensory_perception": "His clothes feel alien and uncomfortable ('lingered instead', 'would make his skin itch'). His painted frown has become a genuine, physically felt expression, deepening the furrow in his brow."
+          },
+          "action": "Climbed back into his painting and resumed his pose."
+        }
+      },
+      {
+        "id": "the_mans_attire",
+        "update": {
+          "role": "Symbol of Identity / Source of Discomfort",
+          "state": {
+            "relationship_to_protagonist": "No longer feels like a natural part of him; now feels like a lingering, alien costume that causes psychological (and almost physical) discomfort."
+          }
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man's internal state transforms his physical reality",
+        "actors": [
+          "the_nameless_man",
+          "the_mans_attire"
+        ],
+        "trigger": "Returning to the painting with new, troubling knowledge",
+        "details": "Upon re-entering his frame, the man's internal turmoil manifests physically. His clothes feel foreign and uncomfortable, and his painted frown becomes a real, deeply felt expression of his muddled state."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Has this internal change permanently altered his physical, painted form?",
+    "Will the daily visitor (Ada Wells?) notice the subtle but real change in his expression?",
+    "How will this newfound physical and emotional discomfort affect his nightly existence and his desire to leave the frame again?",
+    "Will he ever feel comfortable in his own skin (and clothes) again?",
+    "Now that his perspective has fundamentally shifted, what will be his next course of action?"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "steve_crowner",
+        "update": {
+          "role": "Gallery Founder/Owner (in 1963)",
+          "state": {
+            "beliefs_stated_in_1963": "Claims to oppose segregation but sees the Civil Rights Movement as destructive to history; disavows responsibility for Vanderbilt's personal beliefs.",
+            "actions_in_1963": "Opened the gallery, allowed Ada Wells entry, publicly defended the Vanderbilt painting against criticism."
+          }
+        }
+      },
+      {
+        "id": "the_woman_visitor",
+        "update": {
+          "id": "ada_wells",
+          "name": "Ada Wells",
+          "role": "Journalist / Activist (in 1963)",
+          "state": {
+            "actions_in_1963": "Visited the gallery and subsequently wrote articles in local newspapers that were critical of the Vanderbilt painting, which the gallery owner considered defamatory."
+          },
+          "identity": "Confirmed as the woman in the 'menacing' photograph in the brochure."
+        }
+      },
+      {
+        "id": "the_painting",
+        "update": {
+          "history": "Identified as one of Asher Vanderbilt's last works and the central point of a major political and social controversy in 1963."
+        }
+      },
+      {
+        "id": "the_gallery",
+        "update": {
+          "history": "Became a 'platform for political debates' during the Civil Rights Movement in 1963, with its founder taking a public stance in support of displaying a controversial piece of art."
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "The 1963 Gallery Controversy",
+        "actors": [
+          "steve_crowner",
+          "ada_wells",
+          "the_painting"
+        ],
+        "time": "Circa June 1963",
+        "location": "the_gallery",
+        "details": "Journalist Ada Wells criticized the public display of Asher Vanderbilt's 1748 painting, leading to a public conflict with the gallery's founder, Steve Crowner, who defended the work and accused Wells of defamation."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Is the woman who visits the gallery *today* the same Ada Wells from 1963, or a descendant/researcher?",
+    "What were the specific arguments Ada Wells made in her newspaper articles?",
+    "What was the ultimate outcome of the 1963 controversy for the gallery and for Ada Wells?",
+    "Who is the current owner of the gallery?",
+    "How does this historical context explain the renewed interest in the painting from the public, especially the black visitors?"
+  ]
+}

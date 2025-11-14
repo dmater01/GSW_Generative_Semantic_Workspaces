@@ -1,0 +1,45 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "emotional": "Overwhelmed, confused, perplexed",
+            "mental": "Experiencing cognitive dissonance; he senses the negative debate surrounding his creator but struggles to reconcile it with his inherent belief that his creator must be good.",
+            "comprehension": "Does not fully understand every word of the article but grasps the emotional and conflict-ridden subtext."
+          },
+          "belief_system": {
+            "core_belief": "His creator, Asher Vanderbilt, must have been a good person.",
+            "status": "Challenged by the information in the article."
+          }
+        }
+      },
+      {
+        "id": "asher_vanderbilt",
+        "update": {
+          "role": "Creator / Subject of Historical Debate",
+          "perceived_attributes": "His assumed goodness is now in direct conflict with the historical controversy surrounding his work."
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man experiences internal conflict",
+        "actors": [
+          "the_nameless_man",
+          "asher_vanderbilt"
+        ],
+        "trigger": "Reading Steve Crowner's 1963 article",
+        "details": "The man becomes overwhelmed and confused, unable to reconcile the heated debate implied in the text with his deeply held belief in the inherent goodness of his creator."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Will the man's foundational belief in his creator's goodness survive as he learns more?",
+    "How will he resolve this internal conflict between his personal experience (feeling well-created) and the historical reality?",
+    "Will he seek out more information to defend his belief in Vanderbilt, or will he seek the truth, whatever it may be?",
+    "Does the fact that he was created by a potentially 'bad' person change his own sense of self-worth?",
+    "What specific actions did Vanderbilt take that were so controversial, beyond the creation of this one painting?"
+  ]
+}

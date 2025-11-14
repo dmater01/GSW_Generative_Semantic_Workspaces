@@ -1,0 +1,47 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "other_paintings",
+        "update": {
+          "attributes": {
+            "shared_style": "Similar style, lavish fabrics, intricate details",
+            "color_palette": "Mostly muted, with deep jewel tones and dark shadows",
+            "origin_of_style": "Attributed to their creators"
+          }
+        }
+      },
+      {
+        "id": "the_painting",
+        "update": {
+          "attributes": {
+            "style_conformity": "Shares the same artistic style and color palette as the other paintings in the gallery"
+          }
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "the_creators",
+        "name": "The Creators",
+        "role": "Artistic Influencers",
+        "state": {
+          "influence": "Established a consistent aesthetic across all the paintings in the gallery"
+        }
+      }
+    ],
+    "world_building_details": [
+      {
+        "detail": "Aesthetic Cohesion",
+        "description": "All paintings in the gallery, including the protagonist's, share a unified artistic style characterized by lavish, detailed attire and a muted, jewel-toned color palette. This is a deliberate choice by their respective creators."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Are all the paintings by Asher Vanderbilt, or are there other artists who share his style?",
+    "Is there a specific name for this art movement or collection?",
+    "Does the shared style imply a shared 'world' or set of rules for all the painted figures?",
+    "Will the man meet other figures from the paintings who are dressed like him?",
+    "Does this stylistic uniformity have a deeper meaning or purpose within the gallery?"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "emotional": "Slightly uneasy",
+            "perception": "Observes the sculpture and perceives it as inanimate, but imposing"
+          }
+        }
+      },
+      {
+        "id": "the_gallery",
+        "update": {
+          "contents": "Contains a sculpture in the center of the room"
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "the_sculpture",
+        "name": "The Sculpture",
+        "role": "Environmental Feature",
+        "state": {
+          "animation": "Appears inanimate",
+          "presence": "Imposing",
+          "location": "In the centre of the room"
+        },
+        "attributes": {
+          "form": "Tall, statuesque, elegant curves, sharp edges",
+          "surface": "Smooth, pristine, no visible imperfections",
+          "interaction_with_light": "Catches the faint light in all the right places"
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man encounters the sculpture",
+        "actors": [
+          "the_nameless_man",
+          "the_sculpture"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "details": "While exploring, the man observes a large, imposing sculpture that makes him feel uneasy, though he is relieved it does not appear to be alive."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "Is the sculpture truly inanimate, or could it also come to life?",
+    "What does the sculpture depict?",
+    "Who is the artist who created the sculpture?",
+    "Why does the sculpture's presence make the man uneasy?",
+    "Will the sculpture have a more significant role to play in the future?"
+  ]
+}

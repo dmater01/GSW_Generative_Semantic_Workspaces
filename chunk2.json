@@ -1,0 +1,82 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_nameless_man",
+        "update": {
+          "state": {
+            "awareness": "Senses increased activity in the gallery (shadows, noise)",
+            "observation": "Notices increased presence of black members of the public and their interest in him",
+            "mental": "Does not understand the concept of race or the reason for the specific interest",
+            "physical": "Trapped in his painting"
+          }
+        }
+      },
+      {
+        "id": "the_gallery",
+        "update": {
+          "state": {
+            "activity_level": "Busier than usual",
+            "ambient_noise": "Increased",
+            "visual_cues": "Increase of shadows passing by during the day"
+          }
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "gallery_visitors",
+        "name": "Gallery Visitors",
+        "role": "Observers",
+        "state": {
+          "presence": "Perceived as shadows and noise by the nameless man"
+        }
+      },
+      {
+        "id": "black_gallery_visitors",
+        "name": "Black Members of the Public",
+        "role": "Specific Observers",
+        "state": {
+          "interest": "Particularly interested in the nameless man's painting"
+        },
+        "parent_actor": "gallery_visitors"
+      },
+      {
+        "id": "concept_of_race",
+        "name": "The Concept of Race",
+        "role": "Abstract Concept",
+        "state": {
+          "relation_to_protagonist": "Social bonds and meaning have not been implanted into the man's brain"
+        }
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Gallery experiences increased attendance",
+        "actors": [
+          "the_gallery",
+          "gallery_visitors"
+        ],
+        "time": "Lately, during the day"
+      },
+      {
+        "event": "Specific group of visitors show interest",
+        "actors": [
+          "black_gallery_visitors",
+          "the_nameless_man"
+        ],
+        "reason": "Unknown to the nameless man"
+      }
+    ],
+    "updated_spatiotemporal_context": {
+      "time": "Introduces 'day' as a time of observation for the man, contrasting with 'night' as a time of animation."
+    }
+  },
+  "forward_falling_questions": [
+    "Why has the gallery become busier lately?",
+    "What is the specific reason for the black visitors' interest in this particular painting?",
+    "Will the man learn the meaning of race, and if so, how will it affect him?",
+    "Is there a specific event or exhibition at the gallery causing the increased traffic?",
+    "Will the man find a way to communicate with the visitors?"
+  ]
+}

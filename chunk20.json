@@ -1,0 +1,56 @@
+{
+  "semantic_map_update": {
+    "updated_actors": [
+      {
+        "id": "the_leaflet",
+        "update": {
+          "name": "The Brochure/Leaflet",
+          "contents": "Contains an article on page 5 titled 'The Issue of The Civil Rights Movement and how it pertains to this art gallery.'"
+        }
+      }
+    ],
+    "new_actors": [
+      {
+        "id": "the_civil_rights_movement_article",
+        "name": "The Issue of The Civil Rights Movement and how it pertains to this art gallery.",
+        "role": "Article in Brochure",
+        "state": {
+          "location": "Page 5 of the brochure"
+        },
+        "attributes": {
+          "author": "Steve Crowner",
+          "publication_date": "18th June 1963"
+        }
+      },
+      {
+        "id": "steve_crowner",
+        "name": "Steve Crowner",
+        "role": "Author"
+      },
+      {
+        "id": "date_1963_06_18",
+        "name": "18th June 1963",
+        "role": "Temporal Context / Publication Date"
+      }
+    ],
+    "new_events": [
+      {
+        "event": "Man identifies a specific article",
+        "actors": [
+          "the_nameless_man",
+          "the_civil_rights_movement_article"
+        ],
+        "time": "That night",
+        "location": "the_gallery",
+        "details": "The man finds the title, author, and date of an article on page 5 of the brochure, connecting the gallery to the Civil Rights Movement in 1963."
+      }
+    ]
+  },
+  "forward_falling_questions": [
+    "What does Steve Crowner's 1963 article say about the gallery?",
+    "How does the Civil Rights Movement relate to the art, especially the pieces from 1748?",
+    "Is the woman in the photo connected to this article or the Civil Rights Movement?",
+    "Why is a historical article from 1963 included in this current brochure?",
+    "Will this article help the man understand the social context of his own depiction?"
+  ]
+}
